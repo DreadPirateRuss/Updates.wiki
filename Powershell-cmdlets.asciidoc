@@ -3,4 +3,5 @@ PowerShell is great. However, complicated cmdlets are my ultimate pet peeve. Sim
 Simple and easy way to rename a PC. Run both cmdlets.
 
 Rename-Computer -NewName (gwmi Win32_bios).SerialNumber
+
 Restart-Computer
